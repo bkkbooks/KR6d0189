@@ -1,0 +1,458 @@
+canonical_identifier: bkk:krp/KR6d0189/X/v1
+canonical_location: https://kanripo.org/bkk/KR6d0189/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 教觀綱宗釋義
+  identifiers:
+    krp: KR6d0189
+    cbeta: X57n0974
+    cbeta_old_id: X57n0974
+    authorityid: CA0001566
+    json_key: X0974
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X57/X57n0974.xml
+    old_id: X57n0974
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0189_000-X.yaml, hash: 'sha256:f6a72153105b7d98cf3b3b2cb2509a89083a9f82de2cfb3c978c614cf1ef037e'}
+  - {seq: 1, filename: KR6d0189_001-X.yaml, hash: 'sha256:2d9ada744384110397d4137453136658686eebb30d2803ca9bc7b9083702b819'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0189_000-X.markers.yaml, hash: 'sha256:6c3b08fc67613d0f66ec77f98cf23c7d2ebf73a70a025562eee94cfd774e7197'}
+  - {seq: 1, role: markers, filename: assets/KR6d0189_001-X.markers.yaml, hash: 'sha256:f81f079cf932cd2b2b68fd202e69d0e5d947060d1518b53e3b9613553f3f3dd1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0189_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 教觀綱宗釋義目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 8950
+  label: 教觀綱宗釋義
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-2
+    span:
+    - body
+    - 215
+    - 215
+  label: 觀非教不正四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-3
+    span:
+    - body
+    - 379
+    - 379
+  label: 依教設觀數亦略同
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-4
+    span:
+    - body
+    - 445
+    - 445
+  label: 半字滿字
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-5
+    span:
+    - body
+    - 601
+    - 601
+  label: 生滅門不生不滅門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-6
+    span:
+    - body
+    - 824
+    - 824
+  label: 對半明滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-7
+    span:
+    - body
+    - 955
+    - 955
+  label: 涅槃追說四教追泯四教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-8
+    span:
+    - body
+    - 1124
+    - 1124
+  label: 般若帶通別正明圓教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-9
+    span:
+    - body
+    - 1346
+    - 1346
+  label: 秘密不定
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-10
+    span:
+    - body
+    - 1479
+    - 1479
+  label: 法尚無一云何有四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-11
+    span:
+    - body
+    - 1667
+    - 1667
+  label: 四阿含毗尼阿毗曇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-12
+    span:
+    - body
+    - 2026
+    - 2026
+  label: 生滅四諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-13
+    span:
+    - body
+    - 2325
+    - 2325
+  label: 思議生滅十二因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-14
+    span:
+    - body
+    - 2803
+    - 2803
+  label: 實有二諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-15
+    span:
+    - body
+    - 2882
+    - 2882
+  label: 諸行無常四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-16
+    span:
+    - body
+    - 3338
+    - 3338
+  label: 知一切法從因緣生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-17
+    span:
+    - body
+    - 3784
+    - 3784
+  label: 煖頂忍世第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-18
+    span:
+    - body
+    - 3934
+    - 3934
+  label: 八忍八智
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-19
+    span:
+    - body
+    - 4032
+    - 4032
+  label: 真無漏三十四心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-20
+    span:
+    - body
+    - 4223
+    - 4223
+  label: 苦無逼近相四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-21
+    span:
+    - body
+    - 4356
+    - 4356
+  label: 癡如虗空乃至老死如虗空無明如幻化不可得故乃至老死如幻化不可得
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-22
+    span:
+    - body
+    - 4512
+    - 4512
+  label: 幻有空二諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-23
+    span:
+    - body
+    - 4578
+    - 4578
+  label: 兩種含中二諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-24
+    span:
+    - body
+    - 4735
+    - 4735
+  label: 別入通三諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-25
+    span:
+    - body
+    - 4786
+    - 4786
+  label: 圓入通三諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-26
+    span:
+    - body
+    - 4847
+    - 4847
+  label: 諸法不自生四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-27
+    span:
+    - body
+    - 5653
+    - 5653
+  label: 解苦無苦而有真諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-28
+    span:
+    - body
+    - 5753
+    - 5753
+  label: 扶習潤生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-29
+    span:
+    - body
+    - 5896
+    - 5896
+  label: 行則五行差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-30
+    span:
+    - body
+    - 6018
+    - 6018
+  label: 一因逈出不即二邊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-31
+    span:
+    - body
+    - 6064
+    - 6064
+  label: 一果不融諸位差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-32
+    span:
+    - body
+    - 6091
+    - 6091
+  label: 不思議生滅十二因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-33
+    span:
+    - body
+    - 6309
+    - 6309
+  label: 顯中二諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-34
+    span:
+    - body
+    - 6361
+    - 6361
+  label: 圓入別二諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-35
+    span:
+    - body
+    - 6433
+    - 6433
+  label: 別三諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-36
+    span:
+    - body
+    - 6497
+    - 6497
+  label: 圓入別三諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-37
+    span:
+    - body
+    - 6533
+    - 6533
+  label: 圓建立眾生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-38
+    span:
+    - body
+    - 6604
+    - 6604
+  label: 不思議二諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-39
+    span:
+    - body
+    - 6723
+    - 6723
+  label: 圓證三德涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-40
+    span:
+    - body
+    - 6820
+    - 6820
+  label: 十乘觀法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0189_X_001-mulu-41
+    span:
+    - body
+    - 8398
+    - 8398
+  label: 附三慈體相
+  type: mulu
+  level: 1
+hash: sha256:415f0c98457bb6153783637284d81e336710c0cc2b9db5a61ee547a032606a7b

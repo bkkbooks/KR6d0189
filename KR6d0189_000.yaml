@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6d0189/x/v1/juan/0
+seq: 0
+front:
+  text: 教觀綱宗釋義目次觀非教不正四句依教設觀數亦略同半字滿字生滅門不生不滅門對半明滿涅槃追說四教追泯四教般若帶通別正明圓教祕密不定法尚無一云何有四四阿含毗尼阿毗曇生滅四諦思議生滅十二因緣實有二諦諸行無常四句知一切法從因緣生暖頂忍世第一八忍八智真無漏三十四心苦無逼近相四相癡如虗空等幻有空二諦兩種含中二諦別入通三諦圓入通三諦諸法不自生四句解苦無苦而有真諦扶習潤生行則五行差別一因逈出不即二邊一果不融諸位差別不思議生滅十二因緣顯中二諦圓入別二諦別三諦圓入別三諦圓建立衆生不思議二諦圓證三德涅槃十乘觀法附三慈體相教觀綱宗釋義目次終
+  hash: sha256:8658df907c939d007d6defbe0b392190196c6d1c0b26b4310dfd6fe3ba669dab
+  markers:
+  - {type: 其他, offset: 0, content: 教觀綱宗釋義目次, id: KR6d0189_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 教觀綱宗釋義
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X57/X57n0974.xml
+    old_id: X57n0974
+hash: sha256:81ebed35b7adbfe062024df1f5341552380b981e3d0e8751650c6b17a8412d06
