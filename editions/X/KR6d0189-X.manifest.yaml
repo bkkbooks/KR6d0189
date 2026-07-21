@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0189_000-X.yaml, hash: 'sha256:f6a72153105b7d98cf3b3b2cb2509a89083a9f82de2cfb3c978c614cf1ef037e'}
+  - {seq: 0, filename: KR6d0189_000-X.yaml, hash: 'sha256:fafe60f804424d6517090617be0c3868fdd812d48772b2d49ab4218953d6372e'}
   - {seq: 1, filename: KR6d0189_001-X.yaml, hash: 'sha256:2d9ada744384110397d4137453136658686eebb30d2803ca9bc7b9083702b819'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0189_000-X.markers.yaml, hash: 'sha256:6c3b08fc67613d0f66ec77f98cf23c7d2ebf73a70a025562eee94cfd774e7197'}
+  - {seq: 0, role: markers, filename: assets/KR6d0189_000-X.markers.yaml, hash: 'sha256:dfc7e275e54c6800af8c6997a6bc9c6ff9bda533eaf68160a9c4ee543943ca41'}
   - {seq: 1, role: markers, filename: assets/KR6d0189_001-X.markers.yaml, hash: 'sha256:f81f079cf932cd2b2b68fd202e69d0e5d947060d1518b53e3b9613553f3f3dd1'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6d0189_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 教觀綱宗釋義目次
@@ -455,4 +455,4 @@ table_of_contents:
   label: 附三慈體相
   type: mulu
   level: 1
-hash: sha256:415f0c98457bb6153783637284d81e336710c0cc2b9db5a61ee547a032606a7b
+hash: sha256:53af9946f368766ea09945e5a40b1886e77986c86f14e7925d1d4b756b2de913
